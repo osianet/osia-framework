@@ -1,5 +1,5 @@
 # Pinned exact versions for research_batch.py (HuggingFace Jobs).
 # Exact pins mean a compromised upstream release can be compared against
 # what was actually deployed. Update intentionally via PR.
-httpx==0.28.1
+httpx==0.29.0
 huggingface-hub==1.26.0
